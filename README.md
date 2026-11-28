@@ -19,6 +19,7 @@ Welcome to the **Java Singly Linked List Operations** repository! This repositor
 | `program09.java` | Linked List Concatenation from Two Lists | Reads element counts and values to construct two separate `Node09` linked lists (`head1` and `head2`), iterates through both lists to append new `Node09` nodes into a combined chain (`head3`), and traverses `head3` to print each element[cite: 10]. |
 | `program10.java` | Left Rotate Singly Linked List by K Positions | Reads integer inputs into a `LinkedList`, constructs a `Node10` singly linked list (`head` and `tail`), extracts values into a list, normalizes rotation count `R` modulo list size (`start = R % List.size()`), builds a left-rotated `Node10` list (`returhead` and `tail1`), and prints the rotated nodes followed by `Null`[cite: 11] |
 | `program11.java` | Sort Linked List of 0s, 1s, and 2s | Reads array elements into a `Node11` linked list (`head` and `tail`), transfers node values into an `ArrayList`, counts occurrences of `0`s and `1`s, reconstructs sorted values (`0`s, then `1`s, then remaining `2`s) into a new list, prints the result, and builds a sorted `Node11` linked list (`h11` and `t11`)[cite: 12] |
+| `program13.java` | Remove Duplicates from Unsorted Linked List | Reads node values to build a `Node13` singly linked list (`head` and `tail`), inserts unique values into a `LinkedHashMap` to preserve insertion order, builds a deduplicated `Node13` linked list (`h13` and `t13`) from the map entries, and traverses it to print unique elements[cite: 13] |
 ---
 
 ## 🛠️ How to Compile and Run
